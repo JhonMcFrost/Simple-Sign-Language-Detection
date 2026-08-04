@@ -1,0 +1,6 @@
+opencv-python
+numpy
+tensorflow
+tf-keras
+cvzone
+mediapipe
