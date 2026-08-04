@@ -37,6 +37,7 @@ The model is trained to recognize the following 7 signs:
 
 - **Python** — core programming language
 - **TensorFlow / Keras** — deep learning framework used to run the pre-trained model
+- **Google Teachable Machine** — used to train the classification model
 - **tf-keras** — legacy Keras compatibility layer required to load the model
 - **OpenCV (cv2)** — webcam capture, image preprocessing, and on-screen rendering
 - **NumPy** — array manipulation and prediction post-processing
@@ -147,7 +148,8 @@ To use it:
 - **Labels file:** `Model/labels.txt`
 - **Input size:** 224 × 224 pixels
 - **Classes:** 7 sign language gestures
-- **Type:** Convolutional neural network (CNN)
+- **Type:** Convolutional neural network (CNN), trained with Google Teachable Machine
+- **Export:** Standard Teachable Machine Keras export (`.h5` model + `.txt` labels)
 
 ## Tips for Best Results
 
